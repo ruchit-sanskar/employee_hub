@@ -25,6 +25,7 @@
    "default": "Beginner",
    "fieldname": "proficiency",
    "fieldtype": "Select",
+   "in_list_view": 1,
    "label": "Proficiency",
    "options": "Beginner\nIntermediate\nAdvanced\nExpert",
    "reqd": 1
@@ -32,6 +33,7 @@
   {
    "fieldname": "years_of_experience",
    "fieldtype": "Float",
+   "in_list_view": 1,
    "label": "Years Of Experience"
   },
   {
@@ -44,7 +46,7 @@
  "index_web_pages_for_search": 1,
  "istable": 1,
  "links": [],
- "modified": "2026-06-28 13:44:02.081981",
+ "modified": "2026-06-29 16:26:34.921390",
  "modified_by": "Administrator",
  "module": "Employee Hub",
  "name": "Employee Skill",

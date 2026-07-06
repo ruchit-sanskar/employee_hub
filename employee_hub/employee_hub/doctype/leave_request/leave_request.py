@@ -22,7 +22,7 @@ class LeaveRequest(Document):
 
         employee = frappe.get_doc("Employee", self.employee)
         employee.annual_leave_balance = employee.annual_leave_balance - self.total_days
-        employee.employee_status = "On Leave"
+        # employee.employee_status = "On Leave"
         employee.save(ignore_permissions=True)
 
         self.db_set("approval_status", "Approved")

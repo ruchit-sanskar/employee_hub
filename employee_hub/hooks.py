@@ -25,8 +25,8 @@ app_license = "mit"
 # ------------------
 
 # include js, css files in header of desk.html
-# app_include_css = "/assets/employee_hub/css/employee_hub.css"
-# app_include_js = "/assets/employee_hub/js/employee_hub.js"
+app_include_css = "/assets/employee_hub/css/employee_hub.css"
+app_include_js = "/assets/employee_hub/js/employee_hub.js"
 
 # include js, css files in header of web template
 # web_include_css = "/assets/employee_hub/css/employee_hub.css"
@@ -138,13 +138,29 @@ app_license = "mit"
 # ---------------
 # Hook on document methods and events
 
-# doc_events = {
-# 	"*": {
-# 		"on_update": "method",
-# 		"on_cancel": "method",
-# 		"on_trash": "method"
-# 	}
-# }
+doc_events = {
+    "Employee":{
+        "before_save":"employee_hub.employee_hub.doctype.employee.employee.set_full_name"
+    }
+}
+
+# ---------------------------------------------------------
+# Fixtures
+# ---------------------------------------------------------
+fixtures = [
+	{
+		"dt": "Custom Field",
+		"filters": [
+			["name", "in", ["Employee-custom_blood_group"]]
+		],
+	},
+	"Property Setter",
+	"Workflow",
+	"Workflow State",
+	"Workflow Action Master",
+	"Role",
+]
+
 
 # Scheduled Tasks
 # ---------------

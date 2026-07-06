@@ -48,3 +48,7 @@ class Employee(Document):
 	def set_default_leave_balance(self):
 		if self.annual_leave_balance is None:
 			self.annual_leave_balance = 24
+
+
+def set_full_name(doc, method=None):
+	doc.set_full_name()
