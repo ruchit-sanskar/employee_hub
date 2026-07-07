@@ -11,7 +11,7 @@
  "idx": 0,
  "is_standard": "Yes",
  "letter_head": null,
- "modified": "2026-07-06 15:12:19.722807",
+ "modified": "2026-07-06 19:34:07.077497",
  "modified_by": "Administrator",
  "module": "Employee Hub",
  "name": "Department Wise Employee Summary",
@@ -23,9 +23,6 @@
  "roles": [
   {
    "role": "System Manager"
-  },
-  {
-   "role": "Employee"
   },
   {
    "role": "HR Admin"

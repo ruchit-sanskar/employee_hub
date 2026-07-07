@@ -126,13 +126,15 @@ app_include_js = "/assets/employee_hub/js/employee_hub.js"
 # -----------
 # Permissions evaluated in scripted ways
 
-# permission_query_conditions = {
-# 	"Event": "frappe.desk.doctype.event.event.get_permission_query_conditions",
-# }
-#
-# has_permission = {
-# 	"Event": "frappe.desk.doctype.event.event.has_permission",
-# }
+permission_query_conditions = {
+	"Employee": "employee_hub.permissions.employee_query",
+	"Leave Request": "employee_hub.permissions.leave_request_query",
+}
+
+has_permission = {
+	"Employee": "employee_hub.permissions.has_employee_permission",
+	"Leave Request": "employee_hub.permissions.has_leave_request_permission",
+}
 
 # Document Events
 # ---------------
