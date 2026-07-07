@@ -34,7 +34,7 @@ frappe.ui.form.on("Employee", {
 				Terminated: "red",
 			};
 
-			frm.dashboard.set_headline_alert(
+			frm.dashboard.add_indicator(
 				`Status: ${frm.doc.employee_status}`,
 				color_map[frm.doc.employee_status] || "gray"
 			);

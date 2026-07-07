@@ -8,6 +8,7 @@ from frappe.model.document import Document
 class Department(Document):
 	def validate(self):
 		self.validate_duplicate_department_name()
+		
 	def validate_duplicate_department_name(self):
 		if not self.department_name:
 			return
